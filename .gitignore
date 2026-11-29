@@ -9,3 +9,6 @@ __pycache__/
 # 本地图表(结果CSV保留归档,图表不入库)
 *.png
 .DS_Store
+
+# 推送去重锁文件(运行时临时生成,不入库)
+results/.push_done_*
